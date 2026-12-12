@@ -12,7 +12,7 @@ A basic command-line calculator built using Python.
 - Modulus (`%`)
 - Floor division (`//`)
 - Basic operator validation
-- Basic division-by-zero handling
+- An initial, incomplete division-by-zero check
 
 ## Concepts Used
 
@@ -38,8 +38,8 @@ This is an early learning project and is not fully polished yet.
 
 - Results are rounded to whole numbers.
 - Non-numeric inputs are not handled.
-- Division by zero is handled, but other zero-division operations need attention.
-- Error handling and output formatting can be improved.
+- Division by zero is currently prints a warning but still attempts the operation
+- Zero-division errors in division, modulus, and the floor division need proper handling
 
 ## Future Improvements
 
