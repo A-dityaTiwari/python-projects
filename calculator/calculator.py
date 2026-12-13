@@ -16,27 +16,37 @@
     # Enter the value and operator
     # Press enter and see results
 print("=== MINI CALCULATOR ===")
-a=float(input("Enter First Number:"))
-b=input("Enter Operator:")
-c=float(input("Enter Second Number:"))
+try:
+    a=float(input("Enter First Number:"))
+    b=input("Enter Operator:")
+    c=float(input("Enter Second Number:"))
+except ValueError:
+    print("Invalid input! Please enter numeric values")
+    exit()
 if b == "+":
-    result = round(a + c)
+    result = (a + c)
 elif b == "-":
-    result = round(a - c)
+    result = (a - c)
 elif b == "*":
-    result = round(a * c)
+    result = (a * c)
 elif b == "**":
-    result = round(a**c)
+    result = (a**c)
 elif b == "%":
-    result = round(a%c)
+    if c == 0:
+        result = "Not Defined"
+    else:
+        result = (a%c)
 elif b == "/":
     if c == 0:
         result = "Not Defined"
     else:
-        result = round(a/c)
+        result = (a/c)
 elif b == "//":
-    result = round(a//c)
+    if c == 0:
+        result = "Not Defined"
+    else:
+        result = (a//c)
 else:
     result="Invalid Operator"
 
-print(f"Result: {result:,}")
+print(f"Result: {result:,}" if isinstance(result, (int,float)) else f"Result: {result}")
