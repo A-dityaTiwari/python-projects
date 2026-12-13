@@ -1,32 +1,27 @@
+
 # Python Calculator
 
-A basic command-line calculator built using Python.
+A beginner command-line calculator that accepts two numbers and an operator.
 
-## Features
+## Supported Operations
 
-- Addition (`+`)
-- Subtraction (`-`)
-- Multiplication (`*`)
-- Division (`/`)
-- Exponentiation (`**`)
-- Modulus (`%`)
-- Floor division (`//`)
-- Basic operator validation
-- An initial, incomplete division-by-zero check
+- Addition (+)
+- Subtraction (-)
+- Multiplication (*)
+- Division (/)
+- Exponentiation (**)
+- Modulus (%)
+- Floor division (//)
 
-## Concepts Used
+## Concepts Practised
 
-- Variables and data types
+- Variables and numeric data types
 - User input and output
 - Arithmetic operators
 - Conditional statements
-- Basic decision-making logic
+- Basic exception handling
 
 ## How to Run
-
-Make sure Python is installed.
-
-Run the following command from this folder:
 
 ```bash
 python calculator.py
@@ -34,17 +29,8 @@ python calculator.py
 
 ## Current Limitations
 
-This is an early learning project and is not fully polished yet.
+- Performs one calculation per execution.
+- Does not yet have a repeated calculation loop.
+- Input handling and output formatting can be improved.
 
-- Results are rounded to whole numbers.
-- Non-numeric inputs are not handled.
-- Division by zero is currently prints a warning but still attempts the operation
-- Zero-division errors in division, modulus, and the floor division need proper handling
-
-## Future Improvements
-
-- Improve numerical precision.
-- Add robust input validation.
-- Handle all division-by-zero cases.
-- Improve error messages and output formatting.
-- Refactor the code as new Python concepts are learned.
+This is an early learning project that will evolve as I learn more Python.
